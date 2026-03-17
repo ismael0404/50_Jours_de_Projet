@@ -1,34 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Todo List</title>
+    <title>Liste de tâches</title>
 
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
     <main>
       <div class="container">
-        <h1>todos</h1>
+        <h1>tâches</h1>
         <div class="form-wrapper">
           <form>
             <input
               type="text"
               class="todos-input"
-              placeholder="Enter your todo"
+              placeholder="Entrez votre tâche"
             />
           </form>
           <div class="todos-container">
             <ul class="todo-list">
               <template todo-item-template>
-                <li class="todo-item">Your task here</li>
+                <li class="todo-item">Votre tâche ici</li>
               </template>
             </ul>
           </div>
         </div>
-        <p align="center">Left click to toggle completed.</p>
-        <p align="center">Right click to delete todo</p>
+        <p align="center">Clic gauche pour marquer comme terminé.</p>
+        <p align="center">Clic droit pour supprimer la tâche</p>
       </div>
     </main>
     <script src="js/script.js"></script>
